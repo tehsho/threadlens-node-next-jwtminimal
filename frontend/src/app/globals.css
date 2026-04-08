@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  .app-page {
+    @apply min-h-screen bg-gray-50;
+  }
+
+  .app-container {
+    @apply mx-auto max-w-5xl px-6 py-8;
+  }
+
+  .app-card {
+    @apply rounded-xl border border-gray-200 bg-white shadow-sm;
+  }
+
+  .app-card-body {
+    @apply p-5;
+  }
+
+  .app-title {
+    @apply text-3xl font-semibold text-gray-900;
+  }
+
+  .app-subtitle {
+    @apply mt-1 text-sm text-gray-500;
+  }
+
+  .app-section-title {
+    @apply text-xl font-semibold text-gray-900;
+  }
+
+  .app-label {
+    @apply mb-2 block text-sm font-medium text-gray-700;
+  }
+
+  .app-input {
+    @apply w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-gray-900 outline-none;
+  }
+
+  .app-input:focus {
+    @apply border-gray-500 ring-1 ring-gray-300;
+  }
+
+  .app-textarea {
+    @apply min-h-24 w-full rounded-lg border border-gray-300 bg-white px-3 py-2 font-mono text-sm text-gray-900 outline-none;
+  }
+
+  .app-textarea:focus {
+    @apply border-gray-500 ring-1 ring-gray-300;
+  }
+
+  .app-select {
+    @apply w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-gray-900 outline-none;
+  }
+
+  .app-select:focus {
+    @apply border-gray-500 ring-1 ring-gray-300;
+  }
+
+  .app-button {
+    @apply rounded-lg bg-gray-800 px-4 py-2 font-medium text-white transition hover:bg-gray-700 disabled:opacity-60;
+  }
+
+  .app-button-secondary {
+    @apply rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-700 transition hover:bg-gray-100 disabled:opacity-50;
+  }
+
+  .app-muted {
+    @apply text-sm text-gray-500;
+  }
+
+  .app-error {
+    @apply mt-4 text-sm text-red-600;
+  }
+
+  .app-pill {
+    @apply rounded-full border border-gray-300 bg-gray-100 px-2 py-1 text-xs uppercase tracking-wide text-gray-700;
+  }
+}
